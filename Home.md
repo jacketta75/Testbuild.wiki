@@ -1,1 +1,1 @@
-Welcome to the Testbuild wiki!
+[Changelog](http://www.microarea.it:50000/changelog)
